@@ -1,1 +1,1 @@
-Welcome to the Blockchain wiki!
+Welcome to the wiki!
